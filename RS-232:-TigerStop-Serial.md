@@ -29,7 +29,7 @@ Some commands like 'D' have 3 ways to use.
 |'A'|[Analog interface](#a)|'O'|[I/O status](#o)|
 'B'|[Comd & Error Log](#b)|'P'|[Comm 1 position comd](#p)|
 'C'|[Counter interface](#c)|'R'|[Comm 1 Read comd](#r)|
-'D'|[System data iterface](#d)|'S'|[Comm 1 Status + S record loader to controller](#s)|
+'D'|[System data interface](#d)|'S'|[Comm 1 Status + S record loader to controller](#s)|
 'E'|[Comm 1 Estop](#e)|'U'|[Setlist interface](#u)|
 'F'|[Special functions](#f)|'V'|[Comm 1 Version](#v)|
 'G'|[Comm 1 Go comd](#g)|'W'|[Comm 2 write comds](#w)|
